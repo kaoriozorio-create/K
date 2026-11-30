@@ -4,34 +4,7 @@
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <title>Blog</title>
-        <style>
-            header{
-                background-color: rgb(243, 176, 176);
-                color:antiquewhite; 
-                text-align: center; 
-                max-width: 800px;    
-                margin: 0 auto;         
-            }
-            main{
-                background-color: rgb(252, 183, 225);
-                color:rgb(206, 106, 167);
-                max-width: 800px;    
-                margin: 0 auto;
-                padding: 16px;
-            }
-            img{
-                width: 80px;
-                height: 80px;
-            }
-            img{
-                width: 90px;
-                height: 90px;
-            }
-            p{
-                font-weight: bold;
-            }
-
-        </style>
+        <link rel="stylesheet" href="style.css">
     </head>
     <body>
         <header>    
@@ -42,30 +15,48 @@
             <div>
             <img src="Akiyama Mizuki.jpeg" alt="logotipo conceitual da personagem Akiyama Mizuki de pjsk, na paleta de cor rosa.">
             <img src="Mizuki Akiyama Stamps.jpeg" alt="outro logotipo conceitual da mesma personagem, paleta de cores nos tons de rosa, roxo e cinza.">
-            <img src="Mizuki Akiyama.jpeg" alt="logotipo conceitual da Mizuki de pjk, na paleta de cores rosa"
+            <img src="Mizuki Akiyama.jpeg" alt="logotipo conceitual da Mizuki de pjsk, na paleta de cores rosa"
             <h2>Meu primeiro post. ݁⋆ ۶ৎ ݁˖ . ݁</h2>
             <p>Por: Kaori.⋆˙⟡</p>
             <p>Boas-vindas ao meu novo blog! Aqui vou compartilhar dicas de progamação e curiosidades da área de tecnologia.*ੈ✩‧₊˚༺☆༻*ੈ✩‧₊˚</p>
                <button>🎀<span>0</span></button>
                <button>💖<span>0</span></button>
                </div>
+            </article>
+            <article>
+            <div>
+                 <img src="Mizuki.jpeg" Alt="logotipo muito conceitual da Mizuki, na paleta e cores rosa, cinza e um pouco de roxo."
+                <h2>Meu segundo post۶ৎ ݁˖ . ݁</h2>
+                <h2>O primeiro bug literal.۶ৎ ݁˖ . ݁</h2>
+                <p>Por: K✮</p>
+                <p>* Um problema registrado em um computador antigo envolveu uma mariposa presa em um relé, colada no diário técnico como registro do defeito. ੈ✩‧₊˚༺☆༻*ੈ✩‧₊˚</p>
+               <button>🎀<span>0</span></button>
+               <button>💖<span>0</span></button>
+            </div>
+            </article>
+            <article>
+            <div>
+                <img src="mizuki akiyama ۶ৎ.jpeg" alt="Mizuki, cor rosa."
+                 <h2>Meu terceiro post. ݁⋆ ۶ৎ ݁˖ . ݁</h2>
+                 <h2>Curiosidade sobre tecnologia. ۶ৎ</h2>
+            <p>Por: Kaori.⋆˙⟡</p>
+            <p>A primeira programadora da história: No século XIX em 1843, a matemática Ada Lovelace escreveu o primeiro algoritmo destinado a ser processado por uma máquina, a Máquina Analítica de Charles Babbage, consagrando-se como a pioneira da programação.*ੈ✩‧₊˚༺☆༻*ੈ✩‧₊˚</p>
+               <button>🎀<span>0</span></button>
+               <button>💖<span>0</span></button>
+            </div>
+            </article>
+            <article>
+                <div>
+                    <img scr="Amia.jpeg" alt="Mizuki."
+                <h2>Curiosidade sobre tecnologia. ۶ৎ</h2>
+            <p>Por: Kaori.⋆˙⟡</p>
+            <p>O primeiro mouse era de madeira: Criado em 1964 por Doug Engelbart, o protótipo inicial do mouse tinha formato retangular de madeira e apenas um botão.*ੈ✩‧</p>
+            <button>🎀<span>0</span></button>
+               <button>💖<span>0</span></button>
+                </div>
         </Main>
-
+         
+        <script src="script.js"></script>
     </body>
-    <script>
-        const botoes = document.querySelectorAll("button");
-
-        botoes.forEach( function(botao){
-            botao.addEventListener("click", botaoClicado);
-               function botaoClicado(){
-               console.log("fui clicado");
-               let texto = botao.querySelector("span");
-               texto.textContent++;
-            }
-        })
-    
-
-
-
-    </script>
+  
 </html>
